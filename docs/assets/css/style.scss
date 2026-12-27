@@ -499,3 +499,295 @@ strong {
     overflow-x: auto;
   }
 }
+
+/* ===== 全ページ共通ビジュアル強化 =====
+   既存記事 HTML を編集せず、全ページへ統一感のあるビジュアルを適用する。
+   default layout の small enhancer が付与するクラスと連携する。 */
+:root {
+  --portal-primary: #667eea;
+  --portal-secondary: #764ba2;
+  --portal-accent: #159957;
+  --portal-ink: #1f2937;
+  --portal-muted: #667085;
+  --portal-line: #e5e7f3;
+  --portal-soft: #f7f8ff;
+  --portal-card: rgba(255, 255, 255, 0.92);
+  --portal-shadow: 0 18px 50px rgba(38, 45, 118, 0.16);
+}
+
+body {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.24), transparent 24rem),
+    radial-gradient(circle at 82% 8%, rgba(21, 153, 87, 0.18), transparent 24rem),
+    linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-attachment: fixed;
+}
+
+.wrap {
+  max-width: 1440px;
+  border-radius: 20px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.32);
+}
+
+.content {
+  padding: clamp(26px, 4vw, 52px);
+  color: var(--portal-ink);
+}
+
+/* 共通ヒーロー: カスタム hero を持たないページの最初の h1 へ適用 */
+.auto-page-title {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 28px;
+  padding: clamp(24px, 4vw, 38px);
+  border: 0;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(255, 255, 255, 0.22), transparent 10rem),
+    linear-gradient(135deg, #4658c9 0%, var(--portal-primary) 46%, var(--portal-secondary) 100%);
+  color: #fff;
+  box-shadow: var(--portal-shadow);
+  font-size: clamp(1.65rem, 3.3vw, 2.45rem);
+  line-height: 1.25;
+}
+
+.auto-page-title::after {
+  content: "";
+  position: absolute;
+  right: -48px;
+  bottom: -72px;
+  width: 190px;
+  height: 190px;
+  border: 28px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+}
+
+.auto-page-title a {
+  color: #fff;
+}
+
+/* h2 ごとの自動カード化。文字コンテンツ・表・図をまとまりとして見せる */
+.auto-section {
+  margin: 24px 0;
+  padding: clamp(18px, 3vw, 30px);
+  border: 1px solid var(--portal-line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ffffff 0%, var(--portal-soft) 100%);
+  box-shadow: 0 10px 28px rgba(45, 55, 120, 0.08);
+}
+
+.auto-section > h2:first-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--portal-line);
+}
+
+.auto-section > h2:first-child::before {
+  content: "";
+  width: 10px;
+  height: 1.35em;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--portal-primary), var(--portal-secondary));
+  box-shadow: 0 0 0 5px rgba(102, 126, 234, 0.11);
+}
+
+/* リンク見出しを「押せるカード」として可視化 */
+.visual-link-heading {
+  margin: 14px 0;
+  padding: 13px 16px;
+  border: 1px solid var(--portal-line);
+  border-left: 5px solid var(--portal-primary);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 16px rgba(46, 54, 110, 0.07);
+  line-height: 1.45;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.visual-link-heading:hover {
+  transform: translateY(-2px);
+  border-left-color: var(--portal-accent);
+  box-shadow: 0 10px 26px rgba(46, 54, 110, 0.13);
+}
+
+.visual-link-heading a {
+  color: var(--portal-ink);
+  font-weight: 700;
+}
+
+.visual-link-heading a::after {
+  content: "↗";
+  margin-left: 0.45em;
+  color: var(--portal-primary);
+  font-size: 0.86em;
+}
+
+.visual-link-heading a:hover {
+  color: var(--portal-primary);
+  text-decoration: none;
+}
+
+/* テーブル・コード・画像の視認性強化 */
+.table-scroll {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--portal-line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(46, 54, 110, 0.06);
+}
+
+.table-scroll table {
+  margin: 0;
+  border: 0;
+  min-width: 640px;
+}
+
+th {
+  background: linear-gradient(135deg, #eef1ff, #f7f3ff);
+  color: #3730a3;
+}
+
+tr:nth-child(even) td {
+  background: #fafbff;
+}
+
+blockquote {
+  border-left-width: 5px;
+  border-radius: 0 12px 12px 0;
+  box-shadow: 0 5px 16px rgba(46, 54, 110, 0.06);
+}
+
+img, video {
+  border: 1px solid rgba(102, 126, 234, 0.14);
+  box-shadow: 0 10px 26px rgba(30, 41, 82, 0.13);
+}
+
+figcaption {
+  color: var(--portal-muted);
+  font-size: 0.9em;
+}
+
+/* サイドバーをポータル全体のブランド面として強化 */
+#site-nav {
+  width: 270px;
+  padding: 20px 16px 28px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  border-right: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 4px 0 24px rgba(30, 35, 90, 0.14);
+}
+
+#site-nav .nav-title {
+  padding: 2px 8px 14px;
+  border-bottom: 0;
+}
+
+#site-nav .nav-title a {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--portal-primary), var(--portal-secondary));
+  color: #fff;
+  line-height: 1.3;
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.24);
+}
+
+#site-nav .nav-title a:hover {
+  text-decoration: none;
+}
+
+#site-nav .nav-section {
+  margin-top: 24px;
+  font-size: 0.82em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--portal-muted);
+  border-bottom: 1px solid var(--portal-line);
+}
+
+#site-nav .nav-group-label {
+  padding: 5px 8px;
+  border-radius: 8px;
+}
+
+#site-nav ul li a {
+  padding: 7px 10px 7px 22px;
+  border-radius: 9px;
+}
+
+#site-nav ul li a.active {
+  background: linear-gradient(135deg, var(--portal-primary), var(--portal-secondary));
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.22);
+}
+
+@media (min-width: 901px) {
+  body.has-nav {
+    padding-left: 294px;
+  }
+}
+
+/* 共通フッター */
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+  padding: 24px clamp(22px, 4vw, 52px) 30px;
+  border-top: 1px solid var(--portal-line);
+  color: var(--portal-muted);
+  background: linear-gradient(180deg, rgba(247, 248, 255, 0.68), #fff);
+}
+
+.footer-brand {
+  color: var(--portal-secondary);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.footer-note {
+  font-size: 0.92em;
+}
+
+.book-footer {
+  margin: 42px 0 0;
+  padding: 22px 0 8px;
+  background: transparent;
+}
+
+/* 既存トップページや成果ページのカード類とも馴染むよう微調整 */
+.card, .feature-card, .url-box, .install-steps {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(46, 54, 110, 0.07);
+}
+
+@media (max-width: 720px) {
+  .content {
+    padding: 22px 16px;
+  }
+
+  .auto-section {
+    padding: 16px 14px;
+    border-radius: 13px;
+  }
+
+  .auto-page-title {
+    padding: 22px 18px;
+    border-radius: 14px;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 18px 24px;
+  }
+
+  .table-scroll table {
+    min-width: 560px;
+  }
+}

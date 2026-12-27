@@ -15,7 +15,52 @@
       <main class="content">
         {{ content }}
       </main>
+      <footer class="site-footer">
+        <div class="footer-brand">yamamoto-ryuzo portal</div>
+        <div class="footer-note">QGIS × WebGIS × AI — 年度別活動記録と技術ドキュメント</div>
+      </footer>
     </div>
+    <script>
+      // 全ページ共通のビジュアル強化。記事側を編集せず、既存 HTML をカード化する。
+      document.addEventListener('DOMContentLoaded', function () {
+        const main = document.querySelector('main.content');
+        if (!main) return;
+
+        const hasCustomHero = !!main.querySelector('.portal-hero, .y26-hero, .y27-hero');
+        if (!hasCustomHero) {
+          const firstH1 = main.querySelector('h1');
+          if (firstH1) firstH1.classList.add('auto-page-title');
+        }
+
+        // 直下の h2 から次の h2 までを自動セクションカード化する。
+        Array.from(main.children).forEach(function (el) {
+          if (!el.matches || !el.matches('h2') || el.closest('.auto-section')) return;
+          const section = document.createElement('section');
+          section.className = 'auto-section';
+          main.insertBefore(section, el);
+          section.appendChild(el);
+          let next = section.nextSibling;
+          while (next) {
+            const following = next.nextSibling;
+            if (next.nodeType === 1 && next.matches('h2')) break;
+            section.appendChild(next);
+            next = following;
+          }
+        });
+
+        // リンクだけの見出しはカード風リンクへ。表は横スクロール可能な表示枠へ。
+        main.querySelectorAll('h3, h4, h5').forEach(function (heading) {
+          if (heading.querySelector('a')) heading.classList.add('visual-link-heading');
+        });
+        main.querySelectorAll('table').forEach(function (table) {
+          if (table.parentElement && table.parentElement.classList.contains('table-scroll')) return;
+          const wrapper = document.createElement('div');
+          wrapper.className = 'table-scroll';
+          table.parentNode.insertBefore(wrapper, table);
+          wrapper.appendChild(table);
+        });
+      });
+    </script>
     <script type="module">
       import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
       // Kramdown が <pre><code class="language-mermaid"> に変換するため

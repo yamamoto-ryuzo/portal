@@ -11,24 +11,37 @@
       /* ===== 2ペイン・ブックレイアウト ===== */
       * { box-sizing: border-box; }
 
-      body { margin: 0; }
+      body {
+        margin: 0;
+        padding: 0;
+        background:
+          radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.22), transparent 24rem),
+          linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background-attachment: fixed;
+      }
 
       .book-layout {
         display: flex;
+        align-items: flex-start;
+        gap: 20px;
         width: 100%;
         min-height: 100vh;
+        padding: 20px;
       }
 
       /* ---- サイドバー（目次） ---- */
       .book-sidebar {
         width: 260px;
         flex-shrink: 0;
-        border-right: 1px solid #ddd;
-        background: #f6f8fa;
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(14px);
+        box-shadow: 0 14px 36px rgba(30, 35, 90, 0.16);
         padding: 24px 14px 40px;
         position: sticky;
-        top: 0;
-        height: 100vh;
+        top: 20px;
+        height: calc(100vh - 40px);
         overflow-y: auto;
         scrollbar-width: thin;
       }
@@ -85,12 +98,20 @@
         flex: 1;
         min-width: 0;
         padding: 36px 48px 64px;
-        max-width: 900px;
+        max-width: 980px;
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.96);
+        box-shadow: 0 18px 50px rgba(30, 35, 90, 0.18);
       }
 
       /* ---- モバイル: 縦並びに折り畳み ---- */
       @media (max-width: 768px) {
-        .book-layout { flex-direction: column; }
+        .book-layout {
+          flex-direction: column;
+          gap: 10px;
+          padding: 10px;
+        }
 
         .book-sidebar {
           width: 100%;
@@ -149,6 +170,10 @@
       <main class="book-content" id="bookContent">
         {% include site-nav.html %}
         {{ content }}
+        <footer class="site-footer book-footer">
+          <div class="footer-brand">yamamoto-ryuzo portal</div>
+          <div class="footer-note">書籍スタイルの技術ドキュメント</div>
+        </footer>
       </main>
 
     </div>

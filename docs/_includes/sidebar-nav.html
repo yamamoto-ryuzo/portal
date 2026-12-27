@@ -10,6 +10,8 @@
     | where: "dir", "/"
     | where_exp: "p", "p.name contains '.html'"
     | where_exp: "p", "p.name != 'index.html'"
+    | where_exp: "p", "p.name != 'search.html'"
+    | where_exp: "p", "p.name != 'tags.html'"
     | sort: "date" | reverse %}
   {% if root_pages.size > 0 %}
   <div class="nav-section">記事</div>
