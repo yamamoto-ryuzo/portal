@@ -568,6 +568,9 @@ body {
 
 /* h2 ごとの自動カード化。文字コンテンツ・表・図をまとまりとして見せる */
 .auto-section {
+  width: auto;
+  float: none;
+  clear: both;
   margin: 24px 0;
   padding: clamp(18px, 3vw, 30px);
   border: 1px solid var(--portal-line);
@@ -733,6 +736,11 @@ figcaption {
 
 /* 共通フッター */
 .site-footer {
+  position: static;
+  bottom: auto;
+  width: auto;
+  float: none;
+  clear: both;
   display: flex;
   justify-content: space-between;
   align-items: center;
