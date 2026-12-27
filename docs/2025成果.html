@@ -1,0 +1,97 @@
+---
+title: 2025年の成果
+date: 2026-12-27
+tags: [GIS, WebGIS, オープンデータ, DX, AI]
+---
+<link rel="stylesheet" href="./assets/css/year-archive.css">
+
+<div class="ya-hero y2025">
+<p class="ya-kicker">ARCHIVE / 2025</p>
+<h1 id="2025年の成果">2025年の成果</h1>
+<p class="ya-lead">業務DX、オープンデータ、WebGIS、AI連携が交差し、翌年の KASUGAI / AI 自律開発基盤につながる複数の起点が生まれた年。</p>
+<div class="ya-badges"><span>Box写真位置情報</span><span>Re:Earth GeoSuite</span><span>GeoTokyo-Hacker</span><span>渋谷AI提案</span><span>プロジェクトCDE</span><span>backlog × Excel</span></div>
+</div>
+
+<div class="ya-stats">
+<div><strong>2</strong><span>オープンデータ系ハッカソン提案</span></div>
+<div><strong>2</strong><span>WebGISプロダクトの起点</span></div>
+<div><strong>3</strong><span>業務DX・AI連携プロトタイプ</span></div>
+<div><strong>5+</strong><span>公開資料・実装テーマ</span></div>
+</div>
+
+<h2 id="2025年の位置づけ">2025年の位置づけ</h2>
+<p>2025年は、2024年までの QGIS・オープンデータ活動を、単発の提案から「業務で使える仕組み」と「WebGISプロダクト」へ広げた年です。写真位置情報の抽出、CKAN連携、プロジェクトCDE、AIチャットボット、Re:Earth プラグインなど、2026年の KASUGAI / AI 自律開発につながる基盤が並行して生まれました。</p>
+
+<h2 id="代表成果">代表成果</h2>
+<div class="ya-grid">
+<div class="ya-card green">
+<span class="ya-tag">PRODUCT / DX</span>
+<h3>Boxフォルダ写真位置情報抽出アプリ</h3>
+<p>Box フォルダ内の写真から位置情報・撮影日を取得し、CSV / GeoJSON へ出力する仕組みを開始。後の <a href="https://github.com/yamamoto-ryuzo/kasugai_box">kasugai_box</a> API サイドカー化につながる、2025年の実用プロダクトです。</p>
+</div>
+<div class="ya-card">
+<span class="ya-tag">PRODUCT / WebGIS</span>
+<h3>Re:Earth GeoSuite 開発開始</h3>
+<p>Re:Earth Visualizer 向け統合プラグイン <a href="https://github.com/yamamoto-ryuzo/ReEarth_GeoSuite">geo_suite</a> の開発を開始。XYZタイル管理、レイヤ一覧、属性表示、位置情報共有など、後の統合 WebGIS プラグインの起点になりました。</p>
+</div>
+<div class="ya-card orange">
+<span class="ya-tag">HACKATHON / OpenData</span>
+<h3>GeoTokyo-Hacker</h3>
+<p>OpenData Hackathon 2025 に向けて、QGIS 上で CKAN の地理空間データを検索・取得・可視化するアプリ構想を整理。データ形式・構造の多様性と GIS 操作の専門性という課題に対し、取得から可視化までの自動化を提案しました。</p>
+<p><a href="https://github.com/yamamoto-ryuzo/portal/tree/main/ハッカソン/OpenDataHackathon2025_geotokyo-hacker">資料・原稿アーカイブ</a></p>
+</div>
+<div class="ya-card red">
+<span class="ya-tag">HACKATHON / CivicTech</span>
+<h3>渋谷区ダッシュボード・AI提案</h3>
+<p>渋谷区のオープンデータ、SNS、AIを組み合わせ、市民の声の収集・分析・可視化と施策反映を行うダッシュボード構想を整理。シブヤAIコンシェルジュを含む複数の提案資料を作成しました。</p>
+<p><a href="https://github.com/yamamoto-ryuzo/portal/tree/main/ハッカソン/OpenDataHackathon2025_渋谷">渋谷プロジェクト資料</a></p>
+</div>
+<div class="ya-card purple">
+<span class="ya-tag">DX / Project</span>
+<h3>プロジェクトCDE整理開始</h3>
+<p>事業監理におけるプロジェクトCDEの全体構造、データ共有、アクセス制御、承認フロー、空間データ可視化を整理開始。現在の <a href="./Project_CDE/">Project_CDE</a> ドキュメント群へ発展しました。</p>
+</div>
+<div class="ya-card teal">
+<span class="ya-tag">DX / AI</span>
+<h3>backlog連携・Dify・知識発信</h3>
+<ul>
+<li><a href="https://github.com/yamamoto-ryuzo/portal/tree/main/backlog">backlog API × Excel</a> で課題一覧を取得する業務連携シートを作成</li>
+<li><a href="https://github.com/yamamoto-ryuzo/portal/tree/main/Dify">Dify</a> でチャットボット「ゆかりちゃん」を作成</li>
+<li>QGIS 動画投稿用 YouTube アカウントを取得し、知識発信の土台を整備</li>
+</ul>
+</div>
+</div>
+
+<h2 id="オープンデータハッカソン2025の成果">オープンデータ・ハッカソン2025の成果</h2>
+<div class="ya-grid">
+<div class="ya-card orange">
+<h3>GeoTokyo-Hacker が解決しようとした課題</h3>
+<ul>
+<li>オープンデータの形式（CSV / GeoJSON / Shapefile等）や属性名が統一されていない</li>
+<li>座標系・単位・属性意味の違いにより、地図上で正しく重ね合わせるには専門知識が必要</li>
+<li>QGIS 等の操作自体が初心者には複雑で、データは公開されていても活用されにくい</li>
+</ul>
+<p>提案では、CKAN からの検索・取得・QGIS への自動ビジュアライズを通じて、「取得 → 可視化 → 活用 → 改善」の循環を作ることを目指しました。</p>
+</div>
+<div class="ya-card red">
+<h3>渋谷プロジェクトで整理したテーマ</h3>
+<ul>
+<li>まち歩き・コミュニティ・未来ビジョンの XR / ダッシュボード化</li>
+<li>オープンデータ、SNS、AI を組み合わせた市民意見の収集・分析</li>
+<li>行政施策へ反映するための可視化・課題抽出・提案システム</li>
+<li>プライバシー、セキュリティ、継続運用を含むデータガバナンス</li>
+</ul>
+</div>
+</div>
+
+<h2 id="2025年から2026年への接続">2025年から2026年への接続</h2>
+<div class="ya-flow">
+<div class="node"><b>2025</b>Box写真位置情報<br>Re:Earth GeoSuite開始<br>プロジェクトCDE整理</div>
+<div class="arrow">→</div>
+<div class="node"><b>技術基盤</b>位置情報抽出<br>WebGISプラグイン<br>業務データ基盤</div>
+<div class="arrow">→</div>
+<div class="node"><b>2026</b>KASUGAI API サイドカー<br>QGIS × Canvas<br>AI 自律開発基盤</div>
+</div>
+<p class="ya-note">2025年の成果は個別アプリや提案資料にとどまらず、2026年の「QGIS プロジェクトを唯一の正本とし、Web 側はその写像とする」構成へ接続する下地になっています。</p>
+
+<p class="ya-footer"><a href="./index.html">← トップページへ戻る</a> ｜ <a href="./2024成果.html">2024年の成果 ←</a> ｜ <a href="./2026成果.html">2026年の成果 →</a></p>

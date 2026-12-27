@@ -10,7 +10,7 @@
     "control": "-",
     "detected_from": "manifest"
   },
-  "updated": "2026-11-15T22:57:22+09:00",
+  "updated": "2026-12-27T23:38:41+09:00",
   "features": [
     {
       "id": "site.top_live",
@@ -71,26 +71,6 @@
       "last_result": "pass",
       "last_verified": "2026-11-15T22:57:22+09:00",
       "note": "200"
-    },
-    {
-      "id": "site.link.foss4g",
-      "kind": "ui_control",
-      "name": "FOSS4Gもくもく会リンク",
-      "source": "docs/index.md:34",
-      "signature": "GET",
-      "summary": "FOSS4G .md リンク",
-      "needs_runtime": true,
-      "standalone_ok": false,
-      "depends": [
-        "GitHub Pages"
-      ],
-      "verify": {
-        "standalone": "",
-        "integrated": ""
-      },
-      "last_result": "pass",
-      "last_verified": "2026-11-15T22:57:22+09:00",
-      "note": "200(.md raw配信)"
     },
     {
       "id": "site.link.dx",
