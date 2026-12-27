@@ -1,0 +1,171 @@
+---
+title: 2026年の成果
+date: 2026-12-27
+tags: [GIS, QGIS, KASUGAI, AI, WebGIS]
+---
+<style>
+.y26-hero{background:linear-gradient(135deg,#0f3057 0%,#2a5db0 45%,#159957 100%);color:#fff;border-radius:14px;padding:34px 30px 28px;margin:0 0 26px}
+.y26-hero h1{color:#fff;border:none;margin:0 0 6px;font-size:1.9em}
+.y26-hero .y26-sub{opacity:.95;font-size:1.1em;margin:0 0 12px}
+.y26-hero .y26-theme{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);border-radius:24px;padding:8px 18px;font-weight:bold;font-size:1.05em}
+.y26-hero .y26-badges{margin-top:14px}
+.y26-hero .y26-badges span{display:inline-block;background:rgba(255,255,255,.14);border-radius:6px;padding:3px 10px;font-size:.82em;margin:2px 4px 2px 0;letter-spacing:.03em}
+.y26-figcap{text-align:center;font-size:.85em;color:#666}
+.y26-flow{display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.y26-flow .node{border-radius:10px;padding:12px 14px;text-align:center;font-size:.9em;line-height:1.4;flex:1 1 130px;max-width:240px}
+.y26-flow .node b{display:block;font-size:1.05em;margin-bottom:3px}
+.y26-flow .n-qgis{background:#e8f6ee;border:2px solid #159957;color:#0d4f31}
+.y26-flow .n-kasc{background:#fff8e6;border:2px solid #e08600;color:#6b4400}
+.y26-flow .n-canvas{background:#e3effd;border:2px solid #2a5db0;color:#16365f}
+.y26-flow .n-dist{background:#ece9f7;border:2px solid #7c6bc0;color:#3a2f66}
+.y26-flow .arrow{align-self:center;font-size:1.6em;color:#999}
+.y26-note{font-size:.85em;color:#666;text-align:center;margin:4px 0 0}
+.y26-reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}
+.y26-reach .card{border-radius:12px;padding:16px 18px;border-top:6px solid;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:.92em}
+.y26-reach .card h4{margin:0 0 8px;font-size:1.02em}
+.y26-reach .c1{border-top-color:#159957;background:#f3faf6}
+.y26-reach .c2{border-top-color:#2a5db0;background:#f4f8fe}
+.y26-reach .c3{border-top-color:#7c6bc0;background:#f6f3fd}
+.y26-reach .c4{border-top-color:#e08600;background:#fdf6ea}
+.y26-reach .c5{border-top-color:#c0392b;background:#fdf0ee}
+.y26-creed{background:linear-gradient(135deg,#f6f3fd,#eef3fb);border:1px solid #d9d2f0;border-radius:12px;padding:20px 24px;margin:16px 0}
+.y26-creed .y26-motto{text-align:center;font-size:1.12em;font-weight:bold;color:#3a2f66;margin:0 0 14px}
+.y26-creed ol{counter-reset:creed;list-style:none;padding-left:0;margin:0}
+.y26-creed ol li{counter-increment:creed;position:relative;padding:10px 12px 10px 52px;margin-bottom:8px;background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.y26-creed ol li::before{content:counter(creed);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#7c6bc0;color:#fff;font-weight:bold;display:flex;align-items:center;justify-content:center;font-size:.95em}
+.y26-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin:14px 0}
+.y26-grid .card{border-radius:12px;padding:16px 18px 8px;border-top:6px solid;box-shadow:0 2px 8px rgba(0,0,0,.08);background:#fff}
+.y26-grid .card h3{margin-top:0;font-size:1.05em}
+.y26-grid .card ul{padding-left:18px;font-size:.9em}
+.y26-grid .card li{margin-bottom:7px}
+.y26-grid .g1{border-top-color:#2a5db0;background:#f4f8fe}
+.y26-grid .g2{border-top-color:#159957;background:#f3faf6}
+.y26-grid .g3{border-top-color:#e08600;background:#fdf6ea}
+.y26-grid .g4{border-top-color:#7c6bc0;background:#f6f3fd}
+.y26-grid .g5{border-top-color:#c0392b;background:#fdf0ee}
+.y26-kicker{display:block;text-align:center;color:#888;font-size:.85em;letter-spacing:.2em;margin:26px 0 2px}
+</style>
+
+<div class="y26-hero">
+<h1 id="2026年の成果">2026年の成果</h1>
+<p class="y26-sub">QGIS で作ったプロジェクトを、そのまま Web へ。AI がツールを自律駆動する基盤の確立。</p>
+<span class="y26-theme">主成果: QGIS × KASUGAI Canvas による GIS の Web 化システムの確立</span>
+<div class="y26-badges"><span>geo_webview v6.0.0</span><span>6大エンジン</span><span>ライブ双方向連携</span><span>AI 完全操作</span><span>検証 1,812/2,147 pass</span><span>サーバー付き配布</span></div>
+</div>
+
+<figure style="text-align:center">
+<img src="./images/2026成果-overview.png" alt="2026年 GIS成果: QGIS × KASUGAI Canvas と AI 自律駆動基盤 — Web化パイプライン(サーバー付き配布・6大エンジン・ライブ双方向連携)とコア思想・QGIS Live Harness・AI検証84.4%(1,812/2,147件)、KASUGAI Canvas 進化の歩み V6〜V12" style="max-width:100%;height:auto" />
+<figcaption class="y26-figcap" aria-hidden="true">2026年 GIS成果の全体像 — Web化パイプラインと AI 自律駆動基盤</figcaption>
+</figure>
+
+<h2 id="主成果-qgisとkasugai-canvasによるgisのweb化" style="text-align:center;border:none">主成果: QGIS × KASUGAI Canvas による GIS の Web 化システムの確立</h2>
+
+<div class="y26-flow">
+<div class="node n-qgis"><b>QGIS</b>編集・生成<br>(唯一の正本)</div>
+<div class="arrow">→</div>
+<div class="node n-kasc"><b>.kasc + canvas_data/</b>エンジン非依存の<br>写像形式</div>
+<div class="arrow">→</div>
+<div class="node n-canvas"><b>KASUGAI Canvas</b>表示・配布<br>Cesium / MapLibre / OpenLayers<br>Leaflet / GSI Maps / Navara</div>
+<div class="arrow">→</div>
+<div class="node n-dist"><b>配布形態</b>canvas-server.exe<br>静的ホスト / CDN<br>Cloud Run</div>
+</div>
+<p class="y26-note">「QGIS = 編集・生成 / Canvas = 表示・配布」— エンジンも配布形態も交換可能な持続可能構成</p>
+
+<figure style="text-align:center">
+<video controls preload="metadata" style="max-width:100%;height:auto;display:inline-block">
+<source src="./QGISのデータをそのままWeb配信する仕組み.mp4" type="video/mp4" />
+お使いのブラウザは動画再生に対応していません。<a href="./QGISのデータをそのままWeb配信する仕組み.mp4">動画をダウンロード</a>してご覧ください。
+</video>
+<figcaption class="y26-figcap" aria-hidden="true">デモ動画: QGIS のデータをそのまま Web 配信する仕組み</figcaption>
+</figure>
+
+<p>2026年の最大の成果は、<strong>QGIS で作ったプロジェクトをそのまま Web 配信できる仕組みが一式完成した</strong>ことです。
+QGIS プラグイン <a href="https://github.com/yamamoto-ryuzo/qgis_live_harness/tree/master/qgis-plugin/geo_webview">geo_webview</a> と
+WebGIS エンジン <a href="https://github.com/yamamoto-ryuzo/kasugai_canvas">KASUGAI Canvas</a> の連携で、
+「QGIS = 編集・生成 / Canvas = 表示・配布」の役割分担による GIS の Web 化パイプラインが成立しました。</p>
+
+<h3 id="到達点">到達点(2026年12月時点)</h3>
+<div class="y26-reach">
+<div class="card c1">
+<h4>配布単位の完成 <small>(geo_webview v6.0.0 / 2026-12-25)</small></h4>
+エクスポートフォルダに byte Range 対応の <code>canvas-server.exe</code> が同梱され、受け取った側はインストール不要・ダブルクリック一つで WebView2 地図アプリとして開ける。コーディング不要でローカル動作する「サーバー付き配布」が実現
+</div>
+<div class="card c2">
+<h4>サーバレス Web 公開</h4>
+CDN ホスト版(<a href="https://yamamoto-ryuzo.github.io/kasugai-canvas-web/">kasugai-canvas-web</a>)で、静的ホストへのアップロードのみの完全 Web 公開が可能。エンジン = CDN・データ = 外部ホストの分離構成
+</div>
+<div class="card c3">
+<h4>マルチエンジン再生</h4>
+<code>.kasc</code>+<code>canvas_data/</code> というエンジン非依存形式1つで、Cesium(3D)・MapLibre・OpenLayers・Leaflet・GSI Maps・Navara の6エンジンで再生
+</div>
+<div class="card c4">
+<h4>ライブ双方向連携</h4>
+<code>GET /live/kasc</code> がエクスポート不要で現在のプロジェクトをオンデマンド生成し、編集差分・カメラ・選択を双方向同期。Canvas は 3D Tiles 等の重いコンテンツの高速表示メインビューアとしても機能(2画面運用)
+</div>
+<div class="card c5">
+<h4>AI による完全操作</h4>
+QGIS Live Driver(<code>geo_driver</code>)の <code>pyeval</code>/<code>bridge_call</code>/MCP と、各プラグインの自己記述カタログ(<code>pluginInfo()</code>/<code>describe_plugins</code>)により、AI が人間の仲介なしに QGIS 内部と全プラグインを発見・呼出・検証できる。外部 AI からは Canvas 本体 MCP・bridge-hub・Live Driver MCP リレーの多系統で到達可能
+</div>
+</div>
+
+<h3 id="コア思想">コア思想(2026-12 策定 — 今後の連携の正本)</h3>
+<div class="y26-creed">
+<p class="y26-motto">QGIS プロジェクトを唯一の正本とし、Web 側はその写像(mapping)とする。<br>Web 側に編集機能を再実装しない。</p>
+<ol>
+<li><strong>役割分割</strong>: 編集・生成 = QGIS / 表示・配布 = Canvas</li>
+<li><strong>写像の交換可能性</strong>: <code>.kasc</code> はエンジン非依存の写像形式。エンジンも配布形態(EXE/静的ホスト/CDN/Cloud Run)も交換可能</li>
+<li><strong>逆方向は往復であって再編集ではない</strong>: Canvas→QGIS は <code>.kasc</code> 書き戻し(KASC Import)に限定し、正本の分裂を防ぐ</li>
+<li><strong>AI 操作のコアは自己記述性</strong>: 各プラグイン/アプリが自らの機能を機械可読に公開し、AI が発見・呼出・検証できることを設計条件とする</li>
+<li><strong>完成度の測り方</strong>: 写像の忠実度(QML 再現率) × 制御の到達度(AI 検証カバレッジ)</li>
+</ol>
+</div>
+<p>この思想により、一般的な WebGIS 構築が陥りがちな「サーバ側とデスクトップの二重管理」を回避し、
+写像である限りエンジンも配布形態も将来の技術に交換できる持続可能な構成を実現しています。</p>
+
+<span class="y26-kicker">OTHER ACHIEVEMENTS</span>
+<h2 id="その他の2026年の成果" style="text-align:center;border:none;margin-top:0">その他の 2026年の成果</h2>
+
+<div class="y26-grid">
+<div class="card g1">
+<h3 id="qgis-live-harness-aiによるqgis自律開発基盤">QGIS Live Harness — AI による QGIS 自律開発基盤</h3>
+<ul>
+<li>AI エージェントが QGIS を自律駆動してプラグインを開発するハーネスを確立(<a href="https://yamamoto-ryuzo.github.io/qgis_live_harness/">ドキュメント</a>)。ファイル JSONL / REST / MCP の3系統で QGIS 内部を制御</li>
+<li>管理プラグインは9本に拡大: <code>geo_driver</code>(制御ハブ)・<code>geo_webview</code>(Web連携)・<code>geo_search</code>・<code>geo_report</code>・<code>geo_import</code>・<code>geo_legend</code>・<code>geo_excel</code>・<code>geo_userfunc</code>・<code>geo_launcher</code></li>
+<li>AI 操作検証基盤(qgis-ai-verify): QGIS 本体+全プラグインの機能をカタログ化し2,147項目を収録。tool-plane 1,812件 pass の実績で「プロンプトによる GIS 整備」の検証体制を構築</li>
+</ul>
+</div>
+<div class="card g2">
+<h3 id="kasugai-canvas-の展開v6v12">KASUGAI Canvas の展開(V6〜V12)</h3>
+<ul>
+<li><strong>V6 マルチエンジン化</strong>: エンジン別フロント構成と CDN ホスト版の確立</li>
+<li><strong>V7 QGIS連携 / V8 双方向オーサリング</strong>: .kasc 往復(QGIS⇄Canvas)の実現</li>
+<li><strong>V9 UIカスタマイズ / V10 ポータル</strong>: ui.config.json によるコーディング不要の UI 調整、タスク指向ポータル</li>
+<li><strong>V11 解析(計画) / V12 開発基盤</strong>: QGIS Processing をバックエンドに借りる解析構想、完全 AI 対応と本体/ユーザー開発の分離</li>
+<li>リレーション可視化・統合レイヤなどプロジェクト同梱プラグインの参考実装、Canvas 本体 MCP の追加</li>
+</ul>
+</div>
+<div class="card g3">
+<h3 id="qgis関連の個別成果">QGIS 関連の個別成果</h3>
+<ul>
+<li><a href="https://github.com/yamamoto-ryuzo/GEO-search-plugin">GEO-search-plugin</a>: ダウンロード数3万超を機に英語版を作成し国際化</li>
+<li><a href="https://github.com/yamamoto-ryuzo/kasugai_qgis">kasugai_qgis</a>: Rust 製 QGIS ランチャー(v2.9系)。Web UI/HTTP API・プロファイル切替・自動更新を備え、yr-qgis-launcher の系譜を発展</li>
+<li><a href="https://github.com/yamamoto-ryuzo/ReEarth_GeoSuite">Re:Earth GeoSuite</a>: Re:Earth Visualizer 向け統合プラグイン(layers-and-tiles-list / navigation-toolbar / basemap-widget)</li>
+</ul>
+</div>
+<div class="card g4">
+<h3 id="開発運用のai化">開発運用の AI 化</h3>
+<ul>
+<li>KASUGAI Devin タスクキュー運用: AI エージェントの作業を課題台帳(events.jsonl/RESULTS.md)で管理し、1課題1セッション・実装/検証分離の品質担保プロセスを確立</li>
+<li>QML スタイル検証スキル群(50本超): QGIS のレンダラ・シンボルレイヤごとの Web 再現検証を体系化</li>
+</ul>
+</div>
+<div class="card g5">
+<h3 id="イベント-コミュニティ">イベント・コミュニティ</h3>
+<ul>
+<li><a href="https://zenn.dev/hackathons/google-cloud-japan-ai-hackathon-vol4">第4回 Agentic AI Hackathon with Google Cloud</a>: 獣害通報AI管理システム「<a href="https://airs.demo.dx-junkyard.com/">AIRS</a>」の GIS 周りを支援</li>
+<li><a href="./FOSS4G%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A.html">FOSS4Gもくもく会</a> への継続参加</li>
+</ul>
+</div>
+</div>
+
+<p style="margin-top:26px"><a href="./index.html">← トップページへ戻る</a> ｜ <a href="./2027方針.html">2027年の方針 →</a></p>

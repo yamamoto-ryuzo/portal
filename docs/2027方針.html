@@ -1,0 +1,156 @@
+---
+title: 2027年の方針
+date: 2026-12-27
+tags: [GIS, QGIS, KASUGAI, AI, ACP, MCP, 方針]
+---
+<style>
+.y27-hero{background:linear-gradient(135deg,#1a2a6c 0%,#2a5db0 45%,#159957 100%);color:#fff;border-radius:14px;padding:34px 30px 28px;margin:0 0 26px}
+.y27-hero h1{color:#fff;border:none;margin:0 0 6px;font-size:1.9em}
+.y27-hero .y27-sub{opacity:.95;font-size:1.1em;margin:0 0 12px}
+.y27-hero .y27-theme{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);border-radius:24px;padding:8px 18px;font-weight:bold;font-size:1.05em}
+.y27-hero .y27-badges{margin-top:14px}
+.y27-hero .y27-badges span{display:inline-block;background:rgba(255,255,255,.14);border-radius:6px;padding:3px 10px;font-size:.82em;margin:2px 4px 2px 0;letter-spacing:.03em}
+.y27-flow{display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.y27-flow .node{border-radius:10px;padding:12px 14px;text-align:center;font-size:.9em;line-height:1.4;flex:1 1 120px;max-width:230px}
+.y27-flow .node b{display:block;font-size:1.05em;margin-bottom:3px}
+.y27-flow .n-ai{background:#ece9f7;border:2px solid #7c6bc0;color:#3a2f66}
+.y27-flow .n-if{background:#e3effd;border:2px solid #2a5db0;color:#16365f}
+.y27-flow .n-app{background:#e8f6ee;border:2px solid #159957;color:#0d4f31}
+.y27-flow .arrow{align-self:center;font-size:1.6em;color:#999}
+.y27-note{font-size:.85em;color:#666;text-align:center;margin:4px 0 0}
+.y27-pillars{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0}
+.y27-pillar{flex:1 1 260px;border-radius:12px;padding:18px 18px 10px;border-top:6px solid;box-shadow:0 2px 8px rgba(0,0,0,.08);background:#fff}
+.y27-pillar.p1{border-top-color:#2a5db0;background:#f4f8fe}
+.y27-pillar.p2{border-top-color:#159957;background:#f3faf6}
+.y27-pillar.p3{border-top-color:#e08600;background:#fdf6ea}
+.y27-pillar h3{margin-top:0;font-size:1.08em}
+.y27-pillar .y27-tag{display:inline-block;font-size:.75em;font-weight:bold;color:#fff;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+.y27-pillar.p1 .y27-tag{background:#2a5db0}
+.y27-pillar.p2 .y27-tag{background:#159957}
+.y27-pillar.p3 .y27-tag{background:#e08600}
+.y27-pillar ul{padding-left:18px;font-size:.92em}
+.y27-pillar li{margin-bottom:7px}
+.y27-eval{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}
+.y27-eval>div{flex:1 1 280px;border-radius:10px;padding:14px 16px;font-size:.93em}
+.y27-eval .good{background:#eef7f1;border-left:5px solid #159957}
+.y27-eval .warn{background:#fdf3e6;border-left:5px solid #e08600}
+.y27-eval h4{margin:0 0 6px;font-size:1em}
+.y27-table{width:100%;border-collapse:collapse;font-size:.93em}
+.y27-table th{background:#2a5db0;color:#fff;padding:9px 10px;text-align:left}
+.y27-table td{padding:9px 10px;border-bottom:1px solid #e3e3e3;vertical-align:top}
+.y27-table tr:nth-child(even) td{background:#f7f9fc}
+.y27-arrow{color:#159957;font-weight:bold;padding:0 4px}
+.y27-dir{background:linear-gradient(135deg,#f6f3fd,#eef3fb);border:1px solid #d9d2f0;border-radius:12px;padding:18px 22px;margin:14px 0}
+.y27-dir h2{border:none;margin-top:0}
+.y27-kicker{display:block;text-align:center;color:#888;font-size:.85em;letter-spacing:.2em;margin:26px 0 2px}
+</style>
+
+<div class="y27-hero">
+<h1 id="2027年の方針">2027年の方針（素案）</h1>
+<p class="y27-sub">2026年に確立した「AI がツールを自律駆動するアーキテクチャ」を土台に、次の一年へ。</p>
+<span class="y27-theme">メインテーマ（案）: ACP + CLI + MCP による AI 連携の強化 — GIS を身近なツールへ</span>
+<div class="y27-badges"><span>ACP</span><span>CLI</span><span>MCP</span><span>Live Driver パターン</span><span>写像の忠実度</span><span>制御の到達度</span></div>
+</div>
+
+<figure>
+<img src="./images/2027方針-overview.png" alt="2027年 AI-GIS 戦略方針(素案)の概要図: QGIS×AI自律駆動基盤(Live Driverパターン)の構造概要、3つの構成柱(連携面の強化・統一/写像と制御の完遂/実務者向け導線の確立)、2026末からの進化と展開ロードマップ(実務者ツールへの進化・他ツールへのパターン移植)と達成状況/目標" style="max-width:100%;height:auto" />
+<figcaption aria-hidden="true">2027年 AI-GIS 戦略方針の全体像 — 自律駆動基盤・3つの構成柱・進化ロードマップ</figcaption>
+</figure>
+
+<p>2026年に QGIS で確立した「AI がツールを自律駆動するアーキテクチャ」(<a href="./2026成果.html">2026年の成果</a>)の鍵は、
+制御プリミティブ・自己記述カタログ・多系統公開からなる<strong>「Live Driver パターン」</strong>と、
+AI との接続面である <strong>ACP(Agent Client Protocol)+ CLI + MCP の連携</strong>にあります。</p>
+
+<p>2027年はこの連携面を強化・統一し、QGIS 関連のツール群を AI からフルに使える状態へ仕上げるとともに、
+実務者がプロンプトで使える<strong>「身近なツールとしての GIS」</strong>を目指します。</p>
+
+<h2 id="全体構造" style="text-align:center;border:none">全体構造：AI ⇄ 統一連携面 ⇄ ツール群</h2>
+<div class="y27-flow">
+<div class="node n-ai"><b>AI エージェント</b>外部 AI / CLI 系 AI<br>geo_driver AI パネル</div>
+<div class="arrow">⇄</div>
+<div class="node n-if"><b>統一連携テンプレート</b>ACP + CLI + MCP<br>describe_plugins カタログ<br>bridge-hub / MCP リレー</div>
+<div class="arrow">⇄</div>
+<div class="node n-app"><b>ツール群</b>geo_driver・各プラグイン<br>KASUGAI Canvas<br>kasugai_qgis ほか</div>
+</div>
+<p class="y27-note">ツール追加 = 「ドライバ実装 + カタログ公開」に限定できる状態を目指す</p>
+
+<h2 id="デモ動画">デモ動画: 対話だけで地図が完成する AI 操作の仕組み</h2>
+
+<figure style="text-align:center">
+<video controls preload="metadata" style="max-width:100%;height:auto;display:inline-block">
+<source src="./対話だけで地図が完成するAI操作の仕組み.mp4" type="video/mp4" />
+お使いのブラウザは動画再生に対応していません。<a href="./対話だけで地図が完成するAI操作の仕組み.mp4">動画をダウンロード</a>してご覧ください。
+</video>
+<figcaption aria-hidden="true">デモ動画: 対話だけで地図が完成する AI 操作の仕組み — 「身近なツールとしての GIS」のイメージ</figcaption>
+</figure>
+
+<span class="y27-kicker">THREE PILLARS</span>
+<h2 id="柱" style="text-align:center;border:none;margin-top:0">構成柱（素案）</h2>
+
+<div class="y27-pillars">
+<div class="y27-pillar p1">
+<span class="y27-tag">柱1 連携面</span>
+<h3 id="柱1-acp-cli-mcp-連携面の強化と統一">ACP + CLI + MCP 連携面の強化・統一</h3>
+<ul>
+<li>現在個別に存在する接続経路(geo_driver の AI パネル/ACP エージェント対応、CLI 系 AI との連携、MCP = geo_driver 内蔵・Canvas 本体・bridge-hub・Live Driver リレー)を、<strong>ツール非依存の統一連携テンプレート</strong>として整理・文書化する</li>
+<li>QGIS 関連の各ツール(geo_driver・各プラグイン・KASUGAI Canvas・kasugai_qgis 等)が同じ型で AI 連携へ乗る状態を作り、ツール追加を「ドライバ実装+カタログ公開」に限定できるようにする</li>
+<li>AI エージェント側から見た発見性の向上: describe_plugins カタログ・Canvas MCP・bridge-hub のツール宣言を、外部 AI が1つの入口から辿れる導線へ整える</li>
+</ul>
+</div>
+<div class="y27-pillar p2">
+<span class="y27-tag">柱2 土台・最優先</span>
+<h3 id="柱2-土台の完遂">土台の完遂 — 写像の忠実度 × 制御の到達度（継続）</h3>
+<ul>
+<li>QML 未対応領域の解消(ペイントエフェクト・heatmap 等のネイティブ化)、GSI Maps エンジンの調整完了</li>
+<li>qgis-ai-verify の完遂: AI-plane 未検証390項目の消化・fail ゼロ化 — 「プロンプトによる GIS 整備」の実証完成</li>
+<li>V11 解析(QGIS Processing をバックエンドに借りる)の実用化 — AI チャットから空間解析を駆動</li>
+</ul>
+</div>
+<div class="y27-pillar p3">
+<span class="y27-tag">柱3 利用者</span>
+<h3 id="柱3-gis-を身近なツールへ">GIS を身近なツールへ — 実務者側の導線</h3>
+<ul>
+<li>AI が操作する裏側を意識せずに済む表側: V10 ポータル(目的別カード)と ui.config.json のノーコードカスタマイズで、実務者が「ボタンを押す/頼むだけ」の画面を構成</li>
+<li>canvas-server.exe 同梱エクスポート(ダブルクリック配布)の利用マニュアル充実と、非技術者への配布実績づくり</li>
+<li>「QGIS で作り、プロンプトで仕上げ、ワンクリックで配布する」ワークフローの完成と事例化</li>
+<li>V12 開発基盤: 本体コアとユーザー独自開発の分離、データ可視化プラグイン(リレーション結合・混合ジオメトリ等)の充実</li>
+</ul>
+</div>
+</div>
+
+<div class="y27-dir">
+<h2 id="方向性-他ツールとのai連携">方向性: 他ツールとの AI 連携（別途のテーマ）</h2>
+<p>QGIS で確立した「Live Driver パターン」は QGIS 固有ではなく、自動化 API を持つ任意のツールへ移植可能です。
+<strong>AutoCAD / NavisWorks(CAD・BIM)や Office 製品を AI から制御可能なツール群へ拡張する展開は、別途進めるテーマ</strong>とし、
+本プロジェクトでは方向性の共有に留めます。</p>
+<ul>
+<li><strong>パターンの移植性</strong>: 器+制御プリミティブ+自己記述カタログ+MCP 公開の構成は、Office(COM/win32com — geo_excel で実績あり)や CAD/BIM(.NET API)にも原理上適用できる</li>
+<li><strong>留意点</strong>: 製品ごとに自動化 API の系統(COM/.NET/Office.js 等)が異なり、制御プリミティブと検証基盤は個別設計が必要。実機ライセンス環境が前提になる</li>
+<li><strong>核心ユースケース</strong>: 図面(CAD/BIM)⇄ 地図(GIS)の相互参照は、「GIS を身近なツールへ」の延長線上にある土木実務の核心</li>
+</ul>
+</div>
+
+<h2 id="検討-この方向性の評価">検討: 評価メモ</h2>
+<div class="y27-eval">
+<div class="good">
+<h4>強み</h4>
+2026年の資産(制御パターン・検証基盤・多系統公開)がそのまま使える。自己記述性の原則はツールを問わず普遍であり、品質ゲートとして再利用できる。
+</div>
+<div class="warn">
+<h4>優先順位</h4>
+展開を急ぐと QGIS 側の残課題(写像の忠実度・AI-plane 未検証390項目)が置き去りになる。<strong>土台の完遂(柱2)を最優先</strong>とし、連携面の統一(柱1)と身近化(柱3)を並行で進める配分が安全。
+</div>
+</div>
+
+<h2 id="年間の姿">年間の姿（イメージ）</h2>
+<table class="y27-table">
+<thead><tr><th>領域</th><th>2026末の状態</th><th></th><th>2027の目標</th></tr></thead>
+<tbody>
+<tr><td><strong>QGIS 土台</strong></td><td>パイプライン成立・検証未完(390項目)</td><td class="y27-arrow">→</td><td>写像/制御の2指標を完遂</td></tr>
+<tr><td><strong>AI 連携面</strong></td><td>ACP/CLI/MCP が個別に存在</td><td class="y27-arrow">→</td><td>統一連携テンプレートへ整理・全ツール同型化</td></tr>
+<tr><td><strong>利用者</strong></td><td>開発者自身</td><td class="y27-arrow">→</td><td>実務者がプロンプト/ポータルで使う事例</td></tr>
+<tr><td><strong>他ツール連携</strong></td><td>—</td><td class="y27-arrow">→</td><td>方向性の共有(別途展開)</td></tr>
+</tbody>
+</table>
+
+<p style="margin-top:26px"><a href="./2026成果.html">← 2026年の成果</a> ｜ <a href="./index.html">トップページへ戻る</a></p>
